@@ -41,3 +41,4 @@ footer{display:flex;justify-content:space-between;gap:24px;padding:16px 24px 28p
 .me6{display:grid;gap:1.6em}.me6 h3{font:inherit;color:var(--q);margin:0}.me6 h3 b{font-weight:400}.me6 p{color:var(--ink)}
 .solo .big{cursor:auto}.solo h1.t{font-size:2.5rem;line-height:1.04;letter-spacing:-.022em;text-wrap:balance}.solo header{padding-bottom:48px}.solo .ln{font-size:1rem;letter-spacing:0;line-height:1.38}.solo .st{padding-bottom:80px}
 @media(max-width:640px){.solo h1.t{font-size:2rem}.solo .ln{display:none}}
+a.x,.ab a.x{text-decoration:underline;text-decoration-color:#bdbdb8;text-decoration-thickness:1px;text-underline-offset:.22em}a.x:hover,a.x:focus-visible{color:var(--ink);text-decoration-color:currentColor}
