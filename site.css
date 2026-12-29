@@ -42,3 +42,11 @@ footer{display:flex;justify-content:space-between;gap:24px;padding:16px 24px 28p
 .solo .big{cursor:auto}.solo h1.t{font-size:2.5rem;line-height:1.04;letter-spacing:-.022em;text-wrap:balance}.solo header{padding-bottom:48px}.solo .ln{font-size:1rem;letter-spacing:0;line-height:1.38}.solo .st{padding-bottom:80px}
 @media(max-width:640px){.solo h1.t{font-size:2rem}.solo .ln{display:none}}
 a.x,.ab a.x{text-decoration:underline;text-decoration-color:#bdbdb8;text-decoration-thickness:1px;text-underline-offset:.22em}a.x:hover,a.x:focus-visible{color:var(--ink);text-decoration-color:currentColor}
+
+header nav .vs,header nav .go{display:block;white-space:nowrap}.vs .q{color:var(--q)}header nav .go{margin-top:.35em}header nav .go a:first-child{margin-left:0}
+.vs.end{color:var(--q);padding:72px 24px 0;font-size:1.3125rem}.vs.end a{margin-left:.6em;text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}.vs.end a:hover,.vs.end a[aria-current]{color:var(--ink)}body.open .vs.end{display:none}
+.key{font:400 .8125rem/1.35 Arial,Helvetica,sans-serif;margin-bottom:12px}
+.nx{flex-wrap:wrap;align-items:baseline}.nx span{color:var(--q)}
+@media(max-width:640px){header nav .vs a{margin-left:.45em}.vs.end{padding:56px 16px 0;font-size:1rem;white-space:nowrap}.vs.end a{padding:9px 0;display:inline-block;margin-left:.5em}.ctl [data-s=place]{display:none}}
+@media(hover:none) and (min-width:641px){.pm{display:block;list-style:none;padding:0;margin:24px 0 0}#v-paired svg a{pointer-events:none}}
+@media(max-width:640px){header{position:relative}header nav .go{position:absolute;top:5px;right:16px;margin:0}}
